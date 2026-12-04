@@ -20,7 +20,7 @@ const paginate = async function paginate(method, octokit, prPropsToGet) {
 
   const methodProps = {
     owner, repo, state: 'open',
-    base: 'master', sort: 'created',
+    base: 'main', sort: 'created',
     direction: 'asc', page: 1, per_page: 100
   };
 
