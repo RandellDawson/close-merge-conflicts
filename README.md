@@ -1,3 +1,11 @@
+## Archived — No Longer Maintained
+
+This repository is no longer actively maintained and is preserved for historical reference.
+
+The code may no longer be compatible with current APIs or dependencies.
+
+---
+
 This is a one-off script to close PRs with a special comment made on each one.
 The script gets a list of all PRs currently labelled "scope: guide" which also 
 have a "status: merge conflict" and "staus: needs update" label attached to them.
